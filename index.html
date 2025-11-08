@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Weather Now — Responsive Weather App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" id="app">
+    <header class="header">
+      <h1 class="brand">Weather Now</h1>
+      <form id="searchForm" class="search" aria-label="Search for city weather">
+        <label for="cityInput" class="visually-hidden">City</label>
+        <input id="cityInput" name="city" placeholder="Enter city (e.g. Accra)" autocomplete="off" />
+        <button type="submit" id="searchBtn" aria-label="Search">Search</button>
+        <button type="button" id="geoBtn" aria-label="Use my location" title="Use my location">📍</button>
+      </form>
+    </header>
+
+    <section id="card" class="card hidden" aria-live="polite">
+      <div class="card-left">
+        <div id="icon" class="icon" aria-hidden="true"></div>
+        <div class="temp">
+          <span id="temperature">--</span>
+          <span class="unit">°C</span>
+        </div>
+        <div id="desc" class="desc">--</div>
+      </div>
+
+      <div class="card-right">
+        <h2 id="location">--</h2>
+        <ul class="details">
+          <li><strong>Feels like:</strong> <span id="feels">--</span> °C</li>
+          <li><strong>Humidity:</strong> <span id="humidity">--</span>%</li>
+          <li><strong>Wind:</strong> <span id="wind">--</span> m/s</li>
+          <li><strong>Pressure:</strong> <span id="pressure">--</span> hPa</li>
+        </ul>
+        <div class="meta">
+          <small id="time">--</small>
+        </div>
+      </div>
+    </section>
+
+    <div id="message" class="message" role="status"></div>
+
+    <footer class="footer">
+      <p>Data from <a href="https://openweathermap.org/" target="_blank" rel="noopener">OpenWeatherMap</a>. Built with ❤️</p>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
